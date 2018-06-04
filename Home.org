@@ -1,0 +1,4 @@
+* Welcome to rus-probe wiki!
+
+This wiki is used to describe the current developments of the rus-probe project that is being performed 
+in Dr. Kate Ross's lab. 
